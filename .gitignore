@@ -1,0 +1,11 @@
+# Activity data and everything calculated from it stays local
+00_Inputs/
+99_Archive/
+*.json
+*.csv
+*.xlsx
+!01_Emission_Factors/Bangladesh_power_EF_literature_2022.xlsx
+!01_Emission_Factors/Bangladesh_power_EF_table_2022.xlsx
+~$*
+__pycache__/
+*.png
